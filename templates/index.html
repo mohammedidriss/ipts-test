@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head><title>IPTS</title></head>
+  <body>
+    <h1>Welcome to {{ platform_name }}</h1>
+    <p>An Integrated Payment Transformation System — {{ year }} edition.</p>
+    <a href="/about">About</a>
+
+    <hr>
+    <h2>Submit a Payment</h2>
+    <form action="/submit" method="POST">
+      <label>Receiver: <input type="text" name="receiver" required></label><br><br>
+      <label>Amount: <input type="number" name="amount" required></label><br><br>
+      <button type="submit">Send Payment</button>
+    </form>
+  </body>
+</html>
